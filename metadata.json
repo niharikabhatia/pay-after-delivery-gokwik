@@ -1,0 +1,6 @@
+{
+  "name": "Pay After Delivery | Powered by GoKwik",
+  "description": "Interactive fintech ecommerce prototype demonstrating Pay After Delivery powered by GoKwik for AVA STUDIO.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
